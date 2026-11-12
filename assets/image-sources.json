@@ -1,0 +1,161 @@
+{
+  "provider": "Pexels",
+  "note": "Pexels photo pages display Free / Free to use licensing. Confirm current license before commercial publication. Remote images require internet access.",
+  "photos": [
+    {
+      "name": "team",
+      "image_url": "https://images.pexels.com/photos/36963686/pexels-photo-36963686.jpeg?cs=srgb&dl=pexels-drharorswellness-36963686.jpg&fm=jpg",
+      "source_page": "https://www.pexels.com/photo/medical-team-performing-hair-transplant-procedure-36963686/",
+      "description": "Medical team performing a hair transplant procedure in a clinic"
+    },
+    {
+      "name": "scope",
+      "image_url": "https://images.pexels.com/photos/40594081/pexels-photo-40594081.jpeg?cs=srgb&dl=pexels-hulermbel-40594081.jpg&fm=jpg",
+      "source_page": "https://www.pexels.com/photo/dermatologist-examining-patient-s-scalp-with-dermatoscope-40594081/",
+      "description": "Dermatologist examining a patient's scalp with a dermatoscope"
+    },
+    {
+      "name": "tools",
+      "image_url": "https://images.pexels.com/photos/27138340/pexels-photo-27138340.jpeg?cs=srgb&dl=pexels-drmkhawarnazir-27138340.jpg&fm=jpg",
+      "source_page": "https://www.pexels.com/photo/close-up-of-a-doctor-wearing-gloves-holding-a-medical-instrument-27138340/",
+      "description": "Close-up of specialist tools used during hair transplant surgery"
+    },
+    {
+      "name": "device",
+      "image_url": "https://images.pexels.com/photos/13899821/pexels-photo-13899821.jpeg?cs=srgb&dl=pexels-hson-13899821.jpg&fm=jpg",
+      "source_page": "https://www.pexels.com/photo/woman-holding-a-device-13899821/",
+      "description": "Handheld diagnostic device examining the scalp and hair"
+    },
+    {
+      "name": "trichologist",
+      "image_url": "https://images.pexels.com/photos/33756692/pexels-photo-33756692.png?cs=srgb&dl=pexels-jessica-keli-alves-2148649709-33756692.jpg&fm=jpg",
+      "source_page": "https://www.pexels.com/photo/professional-trichologist-holding-hair-tool-33756692/",
+      "description": "Trichologist holding a professional hair analysis tool"
+    },
+    {
+      "name": "hairline",
+      "image_url": "https://images.pexels.com/photos/13060603/pexels-photo-13060603.jpeg?cs=srgb&dl=pexels-lucas-guimaraes-bueno-258458556-13060603.jpg&fm=jpg",
+      "source_page": "https://www.pexels.com/photo/a-man-putting-markings-on-his-client-s-forehead-13060603/",
+      "description": "Clinician marking a patient's forehead during hairline planning"
+    },
+    {
+      "name": "grafts",
+      "image_url": "https://images.pexels.com/photos/27138339/pexels-photo-27138339.jpeg?cs=srgb&dl=pexels-drmkhawarnazir-27138339.jpg&fm=jpg",
+      "source_page": "https://www.pexels.com/photo/close-up-of-hands-of-a-doctor-wearing-gloves-27138339/",
+      "description": "Gloved hands preparing grafts during a hair transplant procedure"
+    },
+    {
+      "name": "grafttools",
+      "image_url": "https://images.pexels.com/photos/27138344/pexels-photo-27138344.jpeg?cs=srgb&dl=pexels-drmkhawarnazir-27138344.jpg&fm=jpg",
+      "source_page": "https://www.pexels.com/photo/hands-of-a-craftsperson-working-on-a-craft-project-27138344/",
+      "description": "Gloved hands and precision tools used during hair graft preparation"
+    },
+    {
+      "name": "treatment",
+      "image_url": "https://images.pexels.com/photos/32260065/pexels-photo-32260065.jpeg?cs=srgb&dl=pexels-drharorswellness-32260065.jpg&fm=jpg",
+      "source_page": "https://www.pexels.com/photo/dermatologist-performing-skin-treatment-in-clinic-32260065/",
+      "description": "Dermatologist providing an in-clinic treatment to a patient"
+    },
+    {
+      "name": "patient",
+      "image_url": "https://images.pexels.com/photos/7108152/pexels-photo-7108152.jpeg?cs=srgb&dl=pexels-pavel-danilyuk-7108152.jpg&fm=jpg",
+      "source_page": "https://www.pexels.com/photo/a-doctor-checking-his-patient-7108152/",
+      "description": "Doctor preparing a patient for a clinical procedure"
+    },
+    {
+      "name": "doctor",
+      "image_url": "https://images.pexels.com/photos/32428850/pexels-photo-32428850.jpeg?cs=srgb&dl=pexels-drharorswellness-32428850.jpg&fm=jpg",
+      "source_page": "https://www.pexels.com/photo/professional-female-doctor-portrait-in-clinic-32428850/",
+      "description": "Female doctor in a modern clinic corridor"
+    },
+    {
+      "name": "clinic",
+      "image_url": "https://images.pexels.com/photos/31844508/pexels-photo-31844508.jpeg?cs=srgb&dl=pexels-drharorswellness-31844508.jpg&fm=jpg",
+      "source_page": "https://www.pexels.com/photo/modern-luxury-clinic-reception-interior-design-31844508/",
+      "description": "Modern specialist clinic reception and waiting area"
+    },
+    {
+      "name": "or",
+      "image_url": "https://images.pexels.com/photos/16556184/pexels-photo-16556184.jpeg?cs=srgb&dl=pexels-mm-dental-56682202-16556184.jpg&fm=jpg",
+      "source_page": "https://www.pexels.com/photo/surgeon-with-patient-in-operating-room-16556184/",
+      "description": "Surgeon performing a procedure in a sterile operating room"
+    },
+    {
+      "name": "consultation",
+      "image_url": "https://images.pexels.com/photos/5214997/pexels-photo-5214997.jpeg?cs=srgb&dl=pexels-shkrabaanthony-5214997.jpg&fm=jpg",
+      "source_page": "https://www.pexels.com/photo/a-patient-having-a-consultation-with-her-doctor-5214997/",
+      "description": "Doctor and patient discussing care during a consultation"
+    },
+    {
+      "name": "female_doctor_portrait",
+      "image_url": "https://images.pexels.com/photos/32115900/pexels-photo-32115900.jpeg?cs=srgb&dl=pexels-konrads-photo-32115900.jpg&fm=jpg",
+      "source_page": "https://www.pexels.com/photo/confident-female-doctor-in-medical-setting-32115900/",
+      "description": "Female doctor portrait in a medical office"
+    },
+    {
+      "name": "smiling_doctor_portrait",
+      "image_url": "https://images.pexels.com/photos/18828741/pexels-photo-18828741.jpeg?cs=srgb&dl=pexels-tessy-agbonome-521343232-18828741.jpg&fm=jpg",
+      "source_page": "https://www.pexels.com/photo/smiling-doctor-with-a-stethoscope-around-her-neck-18828741/",
+      "description": "Smiling female doctor wearing a white coat and stethoscope"
+    },
+    {
+      "name": "doctor_protective_equipment",
+      "image_url": "https://images.pexels.com/photos/5214964/pexels-photo-5214964.jpeg?cs=srgb&dl=pexels-shkrabaanthony-5214964.jpg&fm=jpg",
+      "source_page": "https://www.pexels.com/photo/a-doctor-in-a-white-coat-5214964/",
+      "description": "Female doctor wearing clinical protective equipment"
+    },
+    {
+      "name": "male_doctor_portrait",
+      "image_url": "https://images.pexels.com/photos/5722163/pexels-photo-5722163.jpeg?cs=srgb&dl=pexels-cottonbro-5722163.jpg&fm=jpg",
+      "source_page": "https://www.pexels.com/photo/a-portrait-of-a-doctor-5722163/",
+      "description": "Male doctor portrait in a white coat with a stethoscope"
+    },
+    {
+      "name": "dermatology_treatment",
+      "image_url": "https://images.pexels.com/photos/29648642/pexels-photo-29648642.jpeg?cs=srgb&dl=pexels-rebornfilmes-29648642.jpg&fm=jpg",
+      "source_page": "https://www.pexels.com/photo/dermatology-treatment-session-in-clinic-29648642/",
+      "description": "Dermatologist performing a treatment in a clinic setting"
+    },
+    {
+      "name": "trichologist_portrait",
+      "image_url": "https://images.pexels.com/photos/33756692/pexels-photo-33756692.png?cs=srgb&dl=pexels-jessica-keli-alves-2148649709-33756692.jpg&fm=jpg",
+      "source_page": "https://www.pexels.com/photo/professional-trichologist-holding-hair-tool-33756692/",
+      "description": "Trichologist holding a professional hair analysis tool"
+    },
+    {
+      "name": "patient_examination",
+      "image_url": "https://images.pexels.com/photos/7108152/pexels-photo-7108152.jpeg?cs=srgb&dl=pexels-pavel-danilyuk-7108152.jpg&fm=jpg",
+      "source_page": "https://www.pexels.com/photo/a-doctor-checking-his-patient-7108152/",
+      "description": "Doctor examining and preparing a patient in a clinical setting"
+    },
+    {
+      "name": "dermatology_treatment_alt",
+      "image_url": "https://images.pexels.com/photos/32260065/pexels-photo-32260065.jpeg?cs=srgb&dl=pexels-drharorswellness-32260065.jpg&fm=jpg",
+      "source_page": "https://www.pexels.com/photo/dermatologist-performing-skin-treatment-in-clinic-32260065/",
+      "description": "Dermatologist providing a clinical treatment in a modern clinic"
+    },
+    {
+      "name": "doctor_patient_planning_5215008",
+      "image_url": "https://images.pexels.com/photos/5215008/pexels-photo-5215008.jpeg?cs=srgb&dl=pexels-shkrabaanthony-5215008.jpg&fm=jpg",
+      "source_page": "https://www.pexels.com/photo/woman-consulting-a-doctor-5215008/",
+      "description": "Doctor and patient discussing treatment options during a consultation"
+    },
+    {
+      "name": "doctor_portrait_7904463",
+      "image_url": "https://images.pexels.com/photos/7904463/pexels-photo-7904463.jpeg?cs=srgb&dl=pexels-anntarazevich-7904463.jpg&fm=jpg",
+      "source_page": "https://www.pexels.com/photo/portrait-of-smiling-doctor-with-notebook-7904463/",
+      "description": "Smiling female doctor holding a notebook, wearing a white coat and stethoscope"
+    }
+  ],
+  "visual_review_notes": [
+    "About values section now contains five points: Clinical responsibility, Honest expectations, Respect and privacy, Continuity of support, and Clear communication. The grid lays out one feature tile plus four supporting tiles on desktop and reflows for tablet/mobile.",
+    "Home 1 three-card hero uses consultation, diagnostic assessment and a doctor-patient planning conversation. The old transform-based reveal animation was replaced with opacity-only entrance animation so hover transforms remain smooth and responsive.",
+    "Home 1 Trichology & diagnostics card now shows a dermatologist examining a scalp; other Home 1 cards use relevant hair restoration, treatment, consultation and clinical procedure images with reduced duplication.",
+    "Treatments page Suitability and goals uses a doctor-patient consultation image rather than an unrelated male doctor headshot.",
+    "Doctors page intro and profile imagery uses face-forward doctor portraits with a top-biased focal point so faces remain visible.",
+    "Home 2 360-degree journey uses consultation, scalp examination and hairline planning imagery; the unrelated male-doctor portrait has been removed.",
+    "The stock photos are illustrative and do not represent verified clinic staff; replace staff portraits with approved real team photos before launch.",
+    "Home 2 Explore Care images are now differentiated: hair transplant team, dermatology treatment, and clinician-led assessment. The three cards no longer reuse visually similar graft/instrument close-ups.",
+    "Treatments page adds three consultation package cards with illustrative USD prices ($49/$99/$149); replace with clinic-approved fees before launch."
+  ]
+}
