@@ -946,7 +946,9 @@ img{object-fit:cover}.service-card img,.service-feature-card img,.doctor-card im
   }
   .header .navlinks .mobile-tools,
   .header .navlinks.open .mobile-tools{
-    display:block!important;
+    display:grid!important;
+    grid-template-columns:1fr 1fr;
+    gap:10px;
     width:100%!important;
     padding:16px 0 4px!important;
     margin:0!important;
@@ -954,9 +956,15 @@ img{object-fit:cover}.service-card img,.service-feature-card img,.doctor-card im
   }
   .header .navlinks .mobile-tools [data-theme-toggle],
   .header .navlinks .mobile-tools [data-dir-toggle]{
-    display:none!important;
+    display:grid!important;
+    place-items:center!important;
+    width:100%!important;
+    min-height:44px!important;
+    border-radius:12px!important;
+    font-weight:800;
   }
   .header .navlinks .mobile-tools .mobile-book{
+    grid-column:1/-1;
     display:flex!important;
     align-items:center!important;
     justify-content:center!important;
@@ -1004,5 +1012,141 @@ img{object-fit:cover}.service-card img,.service-feature-card img,.doctor-card im
     width:100%!important;
     padding-left:14px!important;
     padding-right:12px!important;
+  }
+}
+
+/* === PASS 9: full-bleed, properly proportioned images across all pages in tablet view === */
+@media(min-width:601px) and (max-width:1120px){
+  .container{
+    width:calc(100% - 48px)!important;
+    max-width:100%!important;
+  }
+  .home-two-page .hero-home .timeline-step img{
+    width:100%!important;
+    height:auto!important;
+    aspect-ratio:16/10!important;
+    object-fit:cover!important;
+    object-position:center 20%!important;
+  }
+}
+
+@media(min-width:601px) and (max-width:1024px){
+  .hero-grid,
+  .split,
+  .about-intro-grid,
+  .services-lead-grid,
+  .expertise-grid,
+  .assessment-band-grid,
+  .service-gallery-grid,
+  .service-menu-grid,
+  .service-feature-card,
+  .tab-feature,
+  .wave-gallery,
+  .grid.two,
+  .grid.three{
+    grid-template-columns:minmax(0,1fr)!important;
+    gap:26px!important;
+  }
+  .slide-stage{
+    width:100%!important;
+    height:clamp(380px,52vw,460px)!important;
+  }
+  .slide-card{
+    width:58%!important;
+    height:80%!important;
+  }
+  .slide-card.one{left:0!important;top:10%!important}
+  .slide-card.two{left:21%!important;top:2%!important}
+  .slide-card.three{left:42%!important;top:12%!important}
+  .split img,
+  .services-lead-photo img,
+  .expertise-photo img,
+  .assessment-photo img,
+  .editorial-photo,
+  .editorial-photo img{
+    width:100%!important;
+    height:auto!important;
+    aspect-ratio:16/10!important;
+    min-height:320px!important;
+    max-height:460px!important;
+    object-fit:cover!important;
+    object-position:center 20%!important;
+  }
+  .about-image-stack{
+    width:100%!important;
+    min-height:0!important;
+    padding:0 0 36px 0!important;
+  }
+  .about-main-photo{
+    width:100%!important;
+    height:auto!important;
+    aspect-ratio:16/10!important;
+    min-height:320px!important;
+    max-height:460px!important;
+    object-fit:cover!important;
+    object-position:center 20%!important;
+  }
+  .about-small-photo{
+    width:38%!important;
+    height:clamp(160px,24vw,220px)!important;
+    right:12px!important;
+    bottom:0!important;
+    object-fit:cover!important;
+    object-position:center 20%!important;
+  }
+  .photo-stamp{
+    right:16px!important;
+    bottom:16px!important;
+  }
+  .service-feature-card>img,
+  .service-card img,
+  .feature-card img,
+  .principle-card img,
+  .tab-feature img{
+    width:100%!important;
+    height:auto!important;
+    aspect-ratio:16/10!important;
+    min-height:240px!important;
+    max-height:420px!important;
+    object-fit:cover!important;
+    object-position:center 20%!important;
+  }
+  .float-card img{
+    width:100%!important;
+    height:auto!important;
+    aspect-ratio:16/10!important;
+    min-height:190px!important;
+    max-height:380px!important;
+    object-fit:cover!important;
+    object-position:center 20%!important;
+  }
+  .doctor-card img{
+    width:100%!important;
+    height:auto!important;
+    aspect-ratio:16/11!important;
+    min-height:300px!important;
+    max-height:460px!important;
+    object-fit:cover!important;
+    object-position:center 16%!important;
+  }
+  .gallery-large{
+    width:100%!important;
+    min-height:0!important;
+    height:auto!important;
+    aspect-ratio:16/10!important;
+  }
+  .gallery-large img{
+    position:absolute!important;
+    inset:0!important;
+    width:100%!important;
+    height:100%!important;
+    object-fit:cover!important;
+    object-position:center 20%!important;
+  }
+  .wave-track img{
+    width:100%!important;
+    height:clamp(200px,28vw,260px)!important;
+    object-fit:cover!important;
+    object-position:center 20%!important;
   }
 }
